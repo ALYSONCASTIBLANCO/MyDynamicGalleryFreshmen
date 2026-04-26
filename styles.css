@@ -1,0 +1,73 @@
+body{
+    background: #4040c2;
+    background: linear-gradient(90deg, rgba(64, 64, 194, 1) 0%, 
+    rgba(9, 9, 121, 1) 15%, rgba(0, 212, 255, 1) 100%);
+    font-family:Arial, Helvetica, sans-serif;
+    color: white;
+    margin: 0;
+}
+.headnav{
+    background-color: aqua;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/*A new update here: adding styles for the buttons in the header navigation */
+.headnav div button{
+    background-color: #9095A0;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+.headnav div button:hover{
+    background-color: white;
+    color: #4040c2;
+}
+#gallery{
+    display: grid;
+    /*A new update here: instead of using repeat (3, 1fr) we can use auto-fit and minmax 
+    to make the gallery more responsive. Also, I put 320px because is the minimum standard for
+    mobiles*/
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 10px;
+}
+#gallery div, #gallery div img{
+    width: 100%;
+    height: 100%;
+    border-radius: 16px;
+}
+.start_text{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.start_text h2{
+    font-size: 60px;
+}
+.start_text a{
+    color: white;
+}
+/*CSS for the final challenge: the counter*/
+#box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+#box button{
+    background-color: #9095A0;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+#box button:hover{
+    background-color: white;
+    color: #4040c2;
+}
+.last_title{
+    text-align: center;
+    margin-top: 40px;
+}
